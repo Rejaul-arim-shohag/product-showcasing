@@ -212,12 +212,14 @@ productsData.products.forEach((product) => {
     `;
 });
 
-const productCards = document.querySelectorAll(
-    ".product-card img, .product-card h3"
-);
-productCards.forEach((el, index) => {
-    el.addEventListener("click", () => {
-        window.location.href = `product-details.html?id=${productsData.products[index].id}`;
+
+const productCardsClickable = document.querySelectorAll(".product-card img, .product-card h3");
+
+productCardsClickable.forEach(el => {
+    el.addEventListener("click", (e) => {
+        const card = e.target.closest(".product-card");
+        const productId = parseInt(card.querySelector(".add-cart").getAttribute("data-id"));
+        window.location.href = `product-details.html?id=${productId}`;
     });
 });
 

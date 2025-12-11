@@ -50,6 +50,35 @@ body {
     cursor: pointer;
 }
 
+.cart-count {
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.icons {
+    position: relative;
+    /* make badge position relative to this */
+}
+
+.cart-count {
+    background: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;
+    position: absolute;
+    top: -8px;
+    right: -8px;
+}
+
 .wrap {
     max-width: 1100px;
     margin: auto;
