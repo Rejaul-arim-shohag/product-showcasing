@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Commerce Home Page</title>
+    <link rel="stylesheet" href="index.css" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+
+
+
+    <!-- 🔹 Main Navbar -->
+    <nav class="navbar">
+        <div class="logo">PRODUCT SHOWCASING</div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Contact</li>
+            <li>About</li>
+            <li>Sign Up</li>
+        </ul>
+
+        <div class="search-area">
+            <input type="text" placeholder="What are you looking for?" />
+            <i class="ri-search-line"></i>
+        </div>
+
+<div class="icons">
+    <i class="ri-heart-line"></i>
+
+    <!-- Make cart clickable -->
+    <div id="cart-icon" style="display: inline-block; position: relative; cursor: pointer;">
+        <i class="ri-shopping-cart-line"></i>
+        <span id="cart-count" class="cart-count">0</span>
+    </div>
+</div>
+
+
+    </nav>
+
+    <!-- 🔹 Main Layout -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <ul>
+                <li>Woman's Fashion</li>
+                <li>Men's Fashion</li>
+                <li>Electronics</li>
+                <li>Home & Lifestyle</li>
+                <li>Medicine</li>
+                <li>Sports & Outdoor</li>
+                <li>Baby's & Toys</li>
+                <li>Groceries & Pets</li>
+                <li>Health & Beauty</li>
+            </ul>
+        </aside>
+
+        <!-- Slider Section -->
+        <section class="slider">
+            <div class="slides">
+                <div class="slide active">
+                <img src="images/products/monitor12.jpg" alt="iPhone Banner" />
+                </div>
+                <div class="slide">
+                    <img src="images/products/monitor2.jpg"
+                                            alt="iPhone Banner" />
+                </div>
+                <div class="slide">
+                <img src="images/products/monitor11.jpg" alt="iPhone Banner" />
+                </div>
+            </div>
+
+            <!-- Slider dots -->
+            <div class="dots"></div>
+        </section>
+    </div>
+
+
+    <!-- 🔥 Flash Sale Section -->
+    <!-- <section class="flash-sale">
+        <div class="flash-header">
+            <span class="today">Today's</span>
+            <h2>Flash Sales</h2>
+
+            <div class="countdown">
+                <div><span id="days">03</span>
+                    <p>Days</p>
+                </div>
+                <div><span id="hours">23</span>
+                    <p>Hours</p>
+                </div>
+                <div><span id="minutes">19</span>
+                    <p>Minutes</p>
+                </div>
+                <div><span id="seconds">56</span>
+                    <p>Seconds</p>
+                </div>
+            </div>
+
+            <div class="arrow-nav">
+                <i class="ri-arrow-left-s-line" id="prev"></i>
+                <i class="ri-arrow-right-s-line" id="next"></i>
+            </div>
+        </div>
+
+
+
+    </section> -->
+    <!-- Product Cards -->
+    <div class="product-list" id="product-list"></div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dell 24-inch Monitor - Product Details</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="product-details.css" />
+</head>
+
+<body>
+
+    <!-- 🔹 Main Navbar -->
+    <nav class="navbar">
+        <div class="logo">PRODUCT SHOWCASING</div>
+
+        <ul class="nav-links">
+            <li>Home</li>
+            <li>Contact</li>
+            <li>About</li>
+            <li>Sign Up</li>
+        </ul>
+
+        <div class="search-area">
+            <input type="text" placeholder="What are you looking for?" />
+            <i class="ri-search-line"></i>
+        </div>
+
+        <div class="icons">
+            <i class="ri-heart-line"></i>
+            <i class="ri-shopping-cart-line"></i>
+        </div>
+    </nav>
+
+    <div class="wrap" id="product-card">
+        <div class="left">
+            <img id="product-image" src="" alt="Product Image" />
+        </div>
+
+        <div class="right">
+            <h1 id="product-name"></h1>
+            <div class="meta" id="product-category"></div>
+
+            <div class="price-row">
+                <div>
+                    <div class="price" id="product-price"></div>
+                    <div class="old-price" id="product-old-price"></div>
+                </div>
+                <div class="discount-badge" id="product-discount"></div>
+            </div>
+
+            <div class="rating">
+                <div class="stars" id="product-stars"></div>
+                <div id="product-rating-value"></div>
+            </div>
+
+            <p class="desc" id="product-desc">
+                High-quality monitor with crisp display and thin bezels.
+            </p>
+
+            <div class="controls">
+                <div class="qty">
+                    <button id="qty-decr">-</button>
+                    <input id="qty-input" type="number" value="1" min="1" />
+                    <button id="qty-incr">+</button>
+                </div>
+
+                <button class="add-btn" id="add-to-cart">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="product-details.js"></script>
+
+</body>
+
+</html>
